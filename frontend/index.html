@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Multi-Mode AI Agent</title>
+    <!-- Modern Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <i class="fa-solid fa-microchip"></i>
+                <h2>Nexus AI</h2>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="section-title">Sessions</h3>
+                <nav class="nav-menu">
+                    <a href="#" class="nav-item active"><i class="fa-regular fa-message"></i> Sessions</a>
+                </nav>
+            </div>
+
+            <div class="sidebar-section documents-section">
+                <h3 class="section-title">Documents</h3>
+                <div id="documentList" class="document-list">
+                    <!-- Document cards will be injected here -->
+                </div>
+            </div>
+
+            <div class="sidebar-help">
+                <div class="help-card">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <p>Try asking the agent to calculate math, check the date, or ask about AI basics!</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h1>Multi-Mode Agent</h1>
+                    <span class="status-indicator">
+                        <span class="dot"></span> Online and ready
+                    </span>
+                </div>
+                <div class="header-actions">
+                    <div class="upload-section">
+                        <label for="docUpload" class="upload-btn primary-btn">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                            <span>Upload Docs</span>
+                        </label>
+                        <input type="file" id="docUpload" accept=".txt" style="display: none;">
+                    </div>
+
+                    <button class="icon-btn" title="Refresh Session" onclick="window.location.reload()">
+                        <i class="fa-solid fa-arrow-rotate-right"></i>
+                    </button>
+                </div>
+            </header>
+
+            <div class="chat-feed" id="chatFeed">
+                <!-- Welcome Message from AI -->
+                <div class="message ai-message animate-entry">
+                    <div class="avatar"><i class="fa-solid fa-robot"></i></div>
+                    <div class="message-content">
+                        <p>Hello! I am your <strong>Multi-Mode Agent</strong> powered by LangGraph.</p>
+                        <p>I can route your queries dynamically based on intent. Try one of these:</p>
+                        <div class="suggestion-chips">
+                            <button class="chip" onclick="setInput('Calculate 455 multiplied by 18')">Calculate
+                                Math</button>
+                            <button class="chip"
+                                onclick="setInput('What does the document say about Transformers?')">Query Local Docs
+                                (RAG)</button>
+                            <button class="chip" onclick="setInput('Tell me a short poem about coding.')">Standard
+                                Chat</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="input-wrapper">
+                    <input type="text" id="userInput" placeholder="Message the Multi-Mode Agent..." autocomplete="off">
+                    <button id="sendBtn"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+                <div class="disclaimer">AI generated content may be inaccurate.</div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>

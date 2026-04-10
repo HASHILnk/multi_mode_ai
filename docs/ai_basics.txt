@@ -1,0 +1,13 @@
+Artificial Intelligence (AI) is a field of computer science focused on building systems that can perform tasks that normally require human intelligence. These tasks include learning, reasoning, problem solving, perception, and language understanding.
+
+Machine Learning (ML) is a subset of AI where algorithms learn patterns from data. Instead of being explicitly programmed for every task, machine learning models improve their performance as they process more data.
+
+Deep Learning is a specialized area of machine learning that uses neural networks with many layers. These models are particularly effective for tasks such as image recognition, speech recognition, and natural language processing.
+
+Transformers are a type of deep learning architecture introduced in the paper "Attention Is All You Need". Transformers use a mechanism called self-attention to process sequences of data. They are widely used in modern natural language processing systems.
+
+Large Language Models (LLMs) such as GPT and Gemini are built using transformer architectures. These models are trained on massive datasets and can generate human-like text, answer questions, summarize documents, and assist with coding tasks.
+
+Retrieval-Augmented Generation (RAG) is a technique that combines document retrieval with language models. Instead of relying only on the model's training data, RAG retrieves relevant information from documents and provides it as context to the model before generating an answer.
+
+RAG systems typically use vector databases like FAISS or Chroma to store document embeddings. When a user asks a question, the system finds the most relevant document chunks and sends them along with the question to the language model.
